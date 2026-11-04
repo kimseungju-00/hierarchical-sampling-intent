@@ -1,0 +1,17 @@
+﻿data,metric,cmp,delta,p,InfoXLM,mDeBERTa,XLM-R
+unified,rest,hier-0.5 vs none,1.01,0.3816,3.9,0.4,-1.3
+unified,rest,hier-0.5 vs lang,3.43,0.0012,3.6,2.6,4.0
+unified,rest,hier-0.7 vs none,-0.14,0.9123,2.4,0.7,-3.5
+unified,rest,hier-0.7 vs lang,2.28,0.018,2.1,2.9,1.9
+unified,orig,hier-0.5 vs none,2.0,0.1005,4.8,1.6,-0.4
+unified,orig,hier-0.5 vs lang,5.11,0.0052,5.8,6.1,3.4
+unified,orig,hier-0.7 vs none,2.16,0.0382,2.9,2.2,1.3
+unified,orig,hier-0.7 vs lang,5.27,0.0013,3.9,6.7,5.2
+unified_kc,rest,hier-0.5 vs none,-2.38,0.1271,-1.6,-2.0,-3.5
+unified_kc,rest,hier-0.5 vs lang,-0.8,0.5275,0.6,0.3,-3.3
+unified_kc,rest,hier-0.7 vs none,0.49,0.6946,0.8,-0.6,1.3
+unified_kc,rest,hier-0.7 vs lang,2.06,0.0843,3.0,1.6,1.5
+unified_kc,orig,hier-0.5 vs none,1.85,0.1738,0.4,4.4,0.7
+unified_kc,orig,hier-0.5 vs lang,2.04,0.3091,2.3,3.9,-0.1
+unified_kc,orig,hier-0.7 vs none,3.53,0.0011,3.3,4.0,3.3
+unified_kc,orig,hier-0.7 vs lang,3.72,0.0131,5.2,3.5,2.5

@@ -1,0 +1,25 @@
+﻿data,metric,cmp,delta_orig,delta_noleak,p_orig,p_noleak
+KO+Banking,korean_f1,hier-0.5 vs none,-1.24,-1.33,0.0083,0.0038
+KO+Banking,korean_f1,hier-0.7 vs none,-2.2,-2.26,0.0007,0.0005
+KO+Banking,korean_f1,hier-0.5 vs lang,3.98,3.94,0.0006,0.0005
+KO+Banking,korean_f1,hier-0.7 vs lang,3.03,3.0,0.0006,0.0004
+KO+Banking,worst_orig,hier-0.5 vs none,4.39,4.37,0.025,0.0238
+KO+Banking,worst_orig,hier-0.7 vs none,4.55,4.2,0.0317,0.0338
+KO+Banking,worst_orig,hier-0.5 vs lang,7.83,7.97,0.0011,0.0008
+KO+Banking,worst_orig,hier-0.7 vs lang,7.98,7.79,0.0004,0.0002
+KO+Banking,worst_rest,hier-0.5 vs none,5.75,5.26,0.0863,0.1182
+KO+Banking,worst_rest,hier-0.7 vs none,4.6,4.17,0.2222,0.2666
+KO+Banking,worst_rest,hier-0.5 vs lang,10.13,9.75,0.0002,0.0002
+KO+Banking,worst_rest,hier-0.7 vs lang,8.98,8.65,0.0022,0.0025
+KO+CLINC,korean_f1,hier-0.5 vs none,-0.99,-0.95,0.017,0.0198
+KO+CLINC,korean_f1,hier-0.7 vs none,-1.65,-1.69,0.0001,0.0001
+KO+CLINC,korean_f1,hier-0.5 vs lang,2.47,2.53,0.0005,0.0004
+KO+CLINC,korean_f1,hier-0.7 vs lang,1.81,1.78,0.0007,0.0008
+KO+CLINC,worst_orig,hier-0.5 vs none,3.57,3.95,0.1156,0.096
+KO+CLINC,worst_orig,hier-0.7 vs none,5.25,5.4,0.0041,0.0055
+KO+CLINC,worst_orig,hier-0.5 vs lang,6.33,6.81,0.0012,0.0012
+KO+CLINC,worst_orig,hier-0.7 vs lang,8.01,8.26,0.0022,0.0024
+KO+CLINC,worst_rest,hier-0.5 vs none,5.11,4.87,0.2024,0.2265
+KO+CLINC,worst_rest,hier-0.7 vs none,7.97,7.24,0.0484,0.0673
+KO+CLINC,worst_rest,hier-0.5 vs lang,8.08,7.92,0.0202,0.0241
+KO+CLINC,worst_rest,hier-0.7 vs lang,10.94,10.29,0.0027,0.0041
